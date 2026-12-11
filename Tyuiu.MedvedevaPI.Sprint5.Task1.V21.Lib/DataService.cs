@@ -25,7 +25,7 @@ public class DataService : ISprint5Task1V21
                 y = (2 * x - 3) / denominator + 5 * x - Math.Sin(x);
             }
             y = Math.Round(y, 2);
-            string line = $"{y}\n" + Environment.NewLine;
+            string line = $"{y}" + Environment.NewLine;
             File.AppendAllText(path, line);
 
             Console.WriteLine(line.Trim());
