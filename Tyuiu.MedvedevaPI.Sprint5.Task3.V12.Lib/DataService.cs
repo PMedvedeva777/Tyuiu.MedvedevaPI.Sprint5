@@ -9,7 +9,7 @@ public class DataService : ISprint5Task3V12
 {
     public string SaveToFileTextData(int x)
     {
-        string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask2.bin");
+        string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask3.bin");
         double z = (Math.Pow(x,3))/ 2 * Math.Pow((x + 5), 2);
         z = Math.Round(z, 3);
         using (BinaryWriter writer = new BinaryWriter(File.Open(path,FileMode.OpenOrCreate),Encoding.UTF8))
